@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WING-APP</title>
+  <style>
+    :root {
+      --bg: #111214;
+      --panel: #181a1d;
+      --line: #34383e;
+      --text: #e6e8eb;
+      --muted: #9aa0a6;
+      --accent: #d97706;
+      --link: #7dd3fc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, monospace, sans-serif;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      border: 2px solid var(--line);
+      border-left: 8px solid var(--accent);
+      background: var(--panel);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .hero-sub {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .section-title {
+      margin: 28px 0 10px;
+      padding: 6px 10px;
+      background: #202328;
+      border-left: 5px solid var(--text);
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 2px solid var(--line);
+      background: var(--panel);
+    }
+
+    table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      vertical-align: top;
+      text-align: left;
+      word-break: break-word;
+    }
+
+    th {
+      background: #23272d;
+      color: #f3f4f6;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    col.col-no   { width: 64px; }
+    col.col-name { width: 170px; }
+    col.col-desc { width: auto; }
+    col.col-url  { width: 240px; }
+
+    tbody tr:hover {
+      background: #20242a;
+    }
+
+    .no {
+      font-weight: 800;
+      text-align: center;
+      color: var(--accent);
+    }
+
+    .name {
+      font-weight: 700;
+    }
+
+    .desc {
+      font-size: 0.9rem;
+      color: #d4d7dd;
+    }
+
+    .url-link {
+      display: inline-block;
+      color: var(--link);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--link);
+      font-size: 0.85rem;
+      padding: 2px 0;
+    }
+
+    .url-link:hover,
+    .url-link:active {
+      color: #ffffff;
+      border-bottom-style: solid;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1 class="hero-title">WINGーAPP</h1>
+      <p class="hero-sub">タップしてそのまま起動 / 音楽関連・ゲーム一覧</p>
+    </header>
+
+    <h2 class="section-title">≪音楽関連≫</h2>
+    <div class="table-wrap">
+      <table>
+        <colgroup>
+          <col class="col-no" />
+          <col class="col-name" />
+          <col class="col-desc" />
+          <col class="col-url" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>NO</th>
+            <th>アプリ名</th>
+            <th>アプリ説明文</th>
+            <th>URL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="no">①</td>
+            <td class="name">動画から音声ファイル変換</td>
+            <td class="desc">スマホで画録したファイルから音データだけに変換可能</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-to-MP3/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-to-MP3/</a></td>
+          </tr>
+          <tr>
+            <td class="no">②</td>
+            <td class="name">ボーカル除去（歌消し）</td>
+            <td class="desc">音データから歌のみを消す（iPhoneではクラッシュするがブラウザ更新ボタンを押せば更新されいずれデータ完成します。）</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-IOS-OK/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-IOS-OK/</a></td>
+          </tr>
+          <tr>
+            <td class="no">③</td>
+            <td class="name">録音アプリ</td>
+            <td class="desc">iPhoneとiPhone純正イヤフォンを推奨・想定して作成されています。音源を貼って、ボーカルとりくらいなら可能、パソコンでも動くがオーディオインターフェースでは出力はできても入力はできないかも、外部のタイプC入力のマイクなど使用は可能（検証済み）</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-DAW/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-DAW/</a></td>
+          </tr>
+          <tr>
+            <td class="no">④</td>
+            <td class="name">音源分離アプリ</td>
+            <td class="desc">時間はかかるが音源から６パートに分離するアプリ、パソコンで使用を想定※iPhoneでは使用不可、またはアンドロイドなどのスマホなら使用可能かも</td>
+            <td><a class="url-link" href="https://wing1209.github.io/Stem-Separation/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/Stem-Separation/</a></td>
+          </tr>
+          <tr>
+            <td class="no">⑤</td>
+            <td class="name">リズムTOY</td>
+            <td class="desc">直観操作でチープな打ち込みリズム作成ができます。ラップなどする方はループ再生でフリースタイルなどして遊べるかもね！</td>
+            <td><a class="url-link" href="https://wing1209.github.io/AI_MUSIC/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/AI_MUSIC/</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">≪ゲーム≫</h2>
+    <div class="table-wrap">
+      <table>
+        <colgroup>
+          <col class="col-no" />
+          <col class="col-name" />
+          <col class="col-desc" />
+          <col class="col-url" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>NO</th>
+            <th>アプリ名</th>
+            <th>アプリ説明文</th>
+            <th>URL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="no">⑥</td>
+            <td class="name">パズルゲーム</td>
+            <td class="desc">テトリス・ブロックブラスト的な暇つぶしゲームでマルチ対戦可能だが同一のWi-Fiに入っていないと接続できないバグあり！解消できるがめんどくてやってません！マルチ対戦時は好きなブロックを生成可能で楽しめます。</td>
+            <td><a class="url-link" href="https://wing1209.github.io/WING-TETOTETO/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/WING-TETOTETO/</a></td>
+          </tr>
+          <tr>
+            <td class="no">⑦</td>
+            <td class="name">あいうえお麻雀</td>
+            <td class="desc">一人プレイならいけるかも！開発途中で飽きて放置してます。すまん</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-aiueo-GAME/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-aiueo-GAME/</a></td>
+          </tr>
+          <tr>
+            <td class="no">⑧</td>
+            <td class="name">音ゲーム</td>
+            <td class="desc">youtubeなど動画サイトや自分のスマホに入っている動画や音楽ファイルがあれば楽しめる音ゲーです。</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-POP-MUSIC/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-POP-MUSIC/</a></td>
+          </tr>
+          <tr>
+            <td class="no">⑨</td>
+            <td class="name">おえかき人狼ゲーム</td>
+            <td class="desc">ランダムなお題を交代で絵を書き参加者の中にひとりだけお題が見えてない人がいるよ！推理して人狼を探すゲーム！最低３人からです。</td>
+            <td><a class="url-link" href="https://wing1209.github.io/-WING-ART-WOLF/" target="_blank" rel="noopener noreferrer">https://wing1209.github.io/-WING-ART-WOLF/</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
